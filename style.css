@@ -1,0 +1,479 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= ROOT COLOR ================= */
+:root {
+    --pink-main: #ff69b4;
+    --pink-dark: #ff1493;
+    --pink-soft: #ffd6e7;
+    --white: #ffffff;
+    --text: #333;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffe4ec, var(--pink-soft));
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(135deg, var(--pink-main), var(--pink-dark));
+    color: var(--white);
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    font-size: 42px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: var(--pink-main);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ================= SECTION ================= */
+section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+    animation: fadeUp 1s ease;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    text-align: center;
+}
+
+.about img {
+    width: 170px;
+    border-radius: 50%;
+    border: 6px solid var(--pink-main);
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.about img:hover {
+    transform: scale(1.05);
+}
+
+.about h2 {
+    margin-bottom: 10px;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skills span {
+    background: var(--pink-main);
+    color: var(--white);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: var(--pink-dark);
+    transform: scale(1.1);
+}
+
+/* ================= PROJECT ================= */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 5px;
+    background: var(--pink-main);
+    top: 0;
+    left: 0;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: var(--pink-dark);
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: var(--pink-main);
+    color: var(--white);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--pink-dark);
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: var(--pink-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= ROOT COLOR ================= */
+:root {
+    --pink-main: #ff69b4;
+    --pink-dark: #ff1493;
+    --pink-soft: #ffd6e7;
+    --white: #ffffff;
+    --text: #333;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffe4ec, var(--pink-soft));
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(135deg, var(--pink-main), var(--pink-dark));
+    color: var(--white);
+    text-align: center;
+    padding: 60px 20px;
+    animation: fadeDown 1s ease;
+}
+
+header h1 {
+    font-size: 42px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: var(--pink-main);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+    position: relative;
+}
+
+nav a::after {
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: white;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ================= SECTION ================= */
+section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+    animation: fadeUp 1s ease;
+}
+
+/* ================= ABOUT ================= */
+.about {
+    text-align: center;
+}
+
+.about img {
+    width: 170px;
+    border-radius: 50%;
+    border: 6px solid var(--pink-main);
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.about img:hover {
+    transform: scale(1.05);
+}
+
+.about h2 {
+    margin-bottom: 10px;
+}
+
+/* ================= SKILLS ================= */
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skills span {
+    background: var(--pink-main);
+    color: var(--white);
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: var(--pink-dark);
+    transform: scale(1.1);
+}
+
+/* ================= PROJECT ================= */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 5px;
+    background: var(--pink-main);
+    top: 0;
+    left: 0;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: var(--pink-dark);
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+/* ================= BUTTON ================= */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: var(--pink-main);
+    color: var(--white);
+    border-radius: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--pink-dark);
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 10px 0;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: var(--pink-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
