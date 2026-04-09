@@ -88,19 +88,19 @@ section {
 }
 
 .about img {
-    width: 170px;
-    border-radius: 50%;
+    width: 200px;
+    border-radius: 10%;
     border: 6px solid var(--pink-main);
-    margin-bottom: 15px;
-    transition: 0.3s;
+    margin-bottom: 50px;
+    transition: 0.5s;
 }
 
 .about img:hover {
-    transform: scale(1.05);
+    transform: scale(1.10);
 }
 
 .about h2 {
-    margin-bottom: 10px;
+    margin-bottom: 50px;
 }
 
 /* ================= SKILLS ================= */
